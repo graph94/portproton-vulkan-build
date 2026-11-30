@@ -1,0 +1,13 @@
+{
+  "package": "PortProton",
+  "version": "v3.0.3",
+  "buildId": "6bdc1d51",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
