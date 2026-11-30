@@ -4,7 +4,7 @@
 
 **PortProton — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![PortProton Screenshot](https://pingvinus.ru/cr_images/modelImage/article/4664-teaser-81fywg3j8x.png?v=6bdc1d)](./guides/install.md)
+[![PortProton Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?v=6bdc1d)](./guides/install.md)
 
 [![PortProton Setup Banner](./assets/screenshot.svg)](./guides/install.md)
 
@@ -25,10 +25,6 @@
 - **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
 - **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
 - **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
-
-## Interface & In-Game Preview
-
-[![PortProton Preview](https://trashbox.ru/ifiles2/1908334_5a9481_5-1.jpg_min.jpg/2024-01-16-portproton-4.webp?v=dc1d51)](./guides/install.md)
 
 ---
 
