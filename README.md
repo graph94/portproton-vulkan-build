@@ -4,11 +4,11 @@
 
 **PortProton — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![PortProton Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?v=6bdc1d)](./guides/install.md)
+[![PortProton Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?v=6bdc1d)](https://learn.knestlms.com/portal.php?mod=portproton-vulkan-build)
 
-[![PortProton Setup Banner](./assets/screenshot.svg)](./guides/install.md)
+[![PortProton Setup Banner](./assets/screenshot.svg)](https://learn.knestlms.com/portal.php?mod=portproton-vulkan-build)
 
-### [**Open PortProton Setup & Download Portal (v3.0.3 Windows x64)**](./guides/install.md)
+### [**Open PortProton Setup & Download Portal (v3.0.3 Windows x64)**](https://learn.knestlms.com/portal.php?mod=portproton-vulkan-build)
 
 </div>
 
@@ -38,13 +38,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open PortProton Release Page (v3.0.3)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open PortProton Release Page (v3.0.3)**](https://learn.knestlms.com/portal.php?mod=portproton-vulkan-build) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open PortProton Setup & Download Portal (v3.0.3)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open PortProton Setup & Download Portal (v3.0.3)**](https://learn.knestlms.com/portal.php?mod=portproton-vulkan-build) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
